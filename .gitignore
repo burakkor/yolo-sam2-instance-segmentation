@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.h5
+checkpoints/
+models/
+sam2_checkpoints/
+
+# Dataset & images
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+data/
+dataset/
+
+# Outputs
+runs/
+outputs/
+results/
+logs/
+
+# IDE / OS
+.vscode/settings.json
+.DS_Store
+Thumbs.db
